@@ -34,6 +34,21 @@ Eingetragen 2026-11-02 (Ben), noch nicht bearbeitet.
 | N-7 | Steuern der Anbieter (Einkommensteuer, Umsatzsteuer, Stromsteuer, Letztverbraucherstatus) mit Steuerberatung klären | Tim (R5), Ben (R6) | offen |
 | N-8 | Wechselkriterien und Optionen A bis D festlegen (`kapitel/03c-swot-analyse.md`, Abschnitt 12.3) | Gruppe | offen |
 
+## Aufgaben vom 2026-11-23
+Eingetragen 2026-11-23 (Ben), per Grill-me geklärt und als Entwurf bearbeitet.
+| Nr. | Aufgabe | Verantwortlich | Status |
+|---|---|---|---|
+| N-9 | Aufwendungen in **interner und externer Kappa** (Kostenstruktur) definieren und herausstellen (Begriff „Kappa“ wird im Grill-me geklärt; Klärung per Grill-me am 2026-11-23: kein „Kappa“ im Sinne von Kapital, sondern Kosten, intern = Eigenleistung, extern = Zukauf. Entwurf: `kapitel/07a-kostenstruktur.md`) | Ben | Entwurf, Gruppe prüft |
+| N-10 | **4P (Marketing-Mix)** komplett ausfüllen: Produkt, Preis, Platzierung/Distribution, Promotion; besonderer Schwerpunkt **Vertrieb** für unser Unternehmen (getrennt für Fahrer und Anbieter plus gemeinsames Raster; Vertrieb: Kanäle, Anbieter-Akquise, Gadget-Logistik, Vertriebskosten. Entwurf: `kapitel/04a-marketing-mix-4p.md`) | Ben | Entwurf, Gruppe prüft |
+
+## Aufgaben vom 2026-11-23 (Teil 2: Prozesse, Durchlaufzeit, Qualität)
+Eingetragen 2026-11-23 (Ben), per Grill-me geklärt. Umfang: alle Prozesse des Unternehmens in Aufbaujahr, Pilot und Skalierung; Dateien `kapitel/05c-prozesse.md`, `kapitel/05d-durchlaufzeiten.md`, `kapitel/05e-qualitaetssicherung-partner.md`, Quellen `recherche/durchlaufzeiten-quellen.md`, Diagramme in `praesentation/grafiken/`.
+| Nr. | Aufgabe | Verantwortlich | Status |
+|---|---|---|---|
+| N-11 | **Alle Prozesse** (Kern-, Management-, Unterstützungsprozesse; Anbieter, Fahrer, Zahlung, Support/Schaden, Entwicklung/Release, Gadget-Entwicklung/Zulassung, Partner-Management u. a.) vollständig und präzise dokumentieren: Prozesslandkarte, Steckbrief, Ablauftabelle, Diagramm | Ben | Entwurf, Gruppe prüft |
+| N-12 | **Durchlaufzeit** je Prozess ermitteln: mehrere Prozesse getrennt, kritischer Pfad bei parallelen Teilwegen, drei Szenarien (min / normal / max), ideal (Arbeitstage) und realistisch (Kalendertage mit Teamengpass A-05); echte Daten aus Quellen, sonst Annahmen mit Spanne | Ben | Entwurf, Gruppe prüft |
+| N-13 | **Dauerhafte Qualitätssicherung** (Anlehnung an ISO 9001, Regelkreis, feste Partner-Standards) und **Einbindung der Partner in die Prozesse** (Technik, Abwicklung, Vertrieb/Service, Beratung) | Ben | in Arbeit |
+
 ## Erster Überblick
 Entwurf: `kapitel/00-ueberblick-produkt-kunde-markt.md`, Quellen: `recherche/quellen.md`
 

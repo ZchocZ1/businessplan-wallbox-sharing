@@ -30,3 +30,20 @@
 | A-18 | Anteil der Fahrer ohne Heimladen, die Sharing nutzen | Vorschlag: 1 % / 3 % / 5 % | Frei gesetzt, nicht belegt; größter Hebel der Marktgröße (`finanzen/marktgroesse-szenarien.md`) | Annahme, zu prüfen |
 | A-19 | kWh je Monat und Fahrer über Sharing | Vorschlag: 100 / 150 / 200 | Frei gesetzt, nicht belegt | Annahme, zu prüfen |
 | A-20 | Ladeleistung je Wallbox | 11 kW | Typischer Wert, frei gesetzt, nicht belegt | Annahme, zu prüfen |
+| A-21 | Kalkulatorischer Stundensatz für unbezahlte Teamzeit | _offen_ | Vergleichssatz mit Quelle nötig (`kapitel/07a-kostenstruktur.md`, Abschnitt 3.1) | offen |
+| A-22 | Dauer des Gründungs- und Aufbaujahres bis Pilotstart | Modellwert (Programm-Netzplan, `kapitel/05d-durchlaufzeiten.md`): normal 463 Kalendertage, minimal 220, maximal 997; Aufbaubeginn 2026-12-01 angenommen | Ergebnis aus Annahmen A-27 bis A-36, nicht belegt; hängt an Gadget-Entwicklung und Zulassung (Gate N-2) | Modellwert, Gruppe prüft |
+| A-23 | Reserve (Aufschlag auf die Kostensumme) | _offen_ | Spanne mit Begründung festlegen (Excel Nr. 31) | offen |
+| A-24 | Akquisekosten je gewonnenem aktiven Anbieter | _offen_ | im Pilot messen (`kapitel/04a-marketing-mix-4p.md`, Abschnitt 5.4) | offen |
+| A-25 | Akquisekosten je aktivem Fahrer | _offen_ | im Pilot messen | offen |
+| A-26 | Supportstunden je aktivem Nutzer und Monat | _offen_ | im Pilot messen (`kapitel/07a-kostenstruktur.md`, Abschnitt 3.2) | offen |
+| A-27 | Interner Arbeitsaufwand je Prozessschritt (Stunden, min / normal / max) | siehe `finanzen/durchlaufzeit_daten.py` (Schritte mit Quelle A-27) | Schätzung der Gruppe bzw. von Claude, nicht gemessen; im Pilot messen | Annahme, zu prüfen |
+| A-28 | Teamverfügbarkeit je Person und Woche; Wartezeit bis zum Gruppentermin | 10 / 7,5 / 5 Stunden je Woche; Gruppentermin 0 / 3 / 7 Tage | abgeleitet aus A-05 (5 bis 10 Stunden je Woche); Gruppentermin frei gesetzt | Annahme, zu prüfen |
+| A-29 | Reaktions- und Lieferzeiten der Partner (Agentur, Fertiger, Fulfillment, Versicherer, Kanzlei, Steuerberatung, Zahlungs-KYC) | je Schritt in Arbeitstagen, siehe Datendatei und `kapitel/05e-qualitaetssicherung-partner.md` Anhang | frei gesetzt, nicht belegt; Angebote ersetzen den Wert | Annahme, zu prüfen |
+| A-30 | Paketlaufzeit Inland (Hinweg) und Retoure | Hinweg 1 / 2 / 3, Rückweg 2 / 3 / 5 Werktage | keine belegte Inlandszahl gefunden (`recherche/durchlaufzeiten-quellen.md` Abschnitt C) | Annahme, zu prüfen |
+| A-31 | Zeiten von Behörden, Prüfstellen, Notar, Registern und Förderstellen ohne belegte Zahl (Eichamt-Auskunft 10 / 30 / 60 AT, Eichrechts-Konformitätsbewertung 30 / 60 / 120 AT, CE-Prüfung 15 / 25 / 50 AT u. a.) | siehe Datendatei | keine Dauer recherchierbar; Anfragen bei Eichamt und Prüfstellen nötig | Annahme, zu prüfen |
+| A-32 | Kundenreaktionszeiten (Anbieter und Fahrer reagieren auf Aufforderungen, Einrichtung, Bedenkzeit) | je Schritt in Kalendertagen, z. B. Bedenkzeit Anbieter 2 / 7 / 21 | frei gesetzt, durch Pilot und Interviews zu prüfen | Annahme, zu prüfen |
+| A-33 | Auszahlungsrhythmus an Anbieter | monatlich (Wartezeit bis zum Termin 0 / 15 / 31 Tage) | Cocharge zahlt monatlich (`recherche/wettbewerber.md`); Entscheidung offen | Annahme, offen |
+| A-34 | Ladedauer je Vorgang | 0,9 / 1,8 / 3,6 Stunden | abgeleitet aus A-16 (20 kWh) und A-20 (11 kW); 0,9 h bei 10 kWh, 3,6 h bei halber Leistung | Annahme, zu prüfen |
+| A-35 | Entwicklungs-, Fertigungs- und Testzeiten (App-MVP 30 / 60 / 120 AT, Gadget-Entwicklung 40 / 80 / 160 AT, Erstserie 25 / 40 / 70 AT, Feldtest 14 / 28 / 56 KT u. a.) | siehe Datendatei | Prototypzeiten teils sekundär (S-03); sonst frei gesetzt | Annahme, zu prüfen |
+| A-36 | Dauer bis die Mindestzahl Anbieter (A-06) vorregistriert ist | 60 / 120 / 240 Kalendertage | frei gesetzt, nicht belegt | Annahme, zu prüfen |
+| A-37 | SLA-Vorschläge für Partner (Datenpanne-Meldung binnen 24 Stunden, Schnittstellenänderung 30 Tage vorher, Scorecard-Gewichte 35 / 25 / 20 / 10 / 10 %) | siehe `kapitel/05e-qualitaetssicherung-partner.md` | Vorschläge, keine Marktwerte | Annahme, zu prüfen |

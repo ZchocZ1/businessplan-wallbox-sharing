@@ -26,3 +26,4 @@ recherche/statista/
 !.claude/skills/
 .claude/skills/*
 !.claude/skills/onboarding/
+__pycache__/
